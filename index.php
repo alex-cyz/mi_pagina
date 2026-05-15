@@ -17,14 +17,14 @@
 
         <h2>Información Personal</h2>
 
-        <p><strong>Nombre:</strong> Tu Nombre</p>
+        <p><strong>Nombre:</strong> Hair Vargas</p>
         <p><strong>Carrera:</strong> Ingeniería de Software</p>
-        <p><strong>Edad:</strong> 20 años</p>
+        <p><strong>Edad:</strong> 21 años</p>
         <p><strong>Hobbies:</strong> Videojuegos, programación y música</p>
 
         <hr>
 
-        <h2>Calculadora PHP</h2>
+        <h2>Calculadora</h2>
 
         <form method="POST">
 
